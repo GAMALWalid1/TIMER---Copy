@@ -1,0 +1,82 @@
+:root {
+    --bg-gradient: linear-gradient(135deg, #2c3e50, #4ca1af);
+    --text-color: #fff;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --btn-bg: #ffffff20;
+    --btn-bg-hover: #ffffff40;
+}
+
+body.light {
+    --bg-gradient: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    --text-color: #333;
+    --card-bg: rgba(0, 0, 0, 0.05);
+    --btn-bg: #00000010;
+    --btn-bg-hover: #00000030;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    transition: background 0.5s ease, color 0.5s ease;
+}
+
+.timer-container {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 20px;
+    background: var(--card-bg);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+}
+
+.time-display {
+    font-size: 5rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.controls button {
+    background: var(--btn-bg);
+    border: none;
+    margin: 0.5rem;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 12px;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.controls button:hover {
+    background: var(--btn-bg-hover);
+    transform: scale(1.05);
+}
+
+.inputs {
+    margin-bottom: 1.5rem;
+}
+
+.inputs input {
+    width: 80px;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    margin: 0.3rem;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.theme-toggle {
+    margin-top: 1rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-color)
+}
